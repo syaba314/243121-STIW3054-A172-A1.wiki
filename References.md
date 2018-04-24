@@ -4,4 +4,3 @@
 
 3. https://github.com/fanfeilong/exceltk
 
-4. http://rogerdudler.github.io/git-guide/
